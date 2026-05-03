@@ -1,0 +1,24 @@
+{
+  "name": "BearBell",
+  "author": "changing-k-tanaka",
+  "version": "1.0.0",
+  "keywords": ["bearbell", "bear", "life", "bell", "speaker"],
+  "private": false,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "BearBell",
+    "uuid": "1fcf3d42-ff4c-44f9-9e70-5336d930c7ca",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "flint",
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "resources": {
+      "media": []
+    }
+  }
+}
