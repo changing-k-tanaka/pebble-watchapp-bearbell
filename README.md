@@ -3,6 +3,10 @@
 A Pebble Alloy project — embedded JavaScript on the watch, powered by Moddable
 XS, alongside C.
 
+## market
+
+BearBell - Pebble Appstore https://apps.repebble.com/8dc9802adc3745f08cc4c913
+
 ## Building & running
 
 ```sh
